@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI评分标准审查台</title><style>
+:root{--paper:#f7f4ec;--ink:#30382f;--muted:#70786d;--line:#d8d5c9;--rust:#b85c38;--sage:#74866a;--ochre:#c69a45;--plum:#806477;--white:#fffefa;--soft:#eeeadf}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "Microsoft YaHei",Arial,sans-serif}
+main{max-width:1100px;margin:24px auto;padding:0 16px}header{border-bottom:3px solid var(--ink);padding:8px 2px 18px}
+.kicker{font-size:12px;letter-spacing:2px;color:var(--rust);font-weight:bold}h1{font-size:30px;margin:5px 0 2px;letter-spacing:1px}header p{color:var(--muted);margin:4px 0 0}
+h2{font-size:19px;margin:0 0 10px}h3{font-size:15px;margin:0 0 6px}.layout{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;margin-top:16px}
+.panel{background:var(--white);border:1px solid var(--line);padding:16px;border-radius:4px}.sectionno{color:var(--rust);font-size:12px;font-weight:bold;letter-spacing:1px}
+.callout{background:var(--soft);padding:12px 14px;border-left:4px solid var(--rust);margin:12px 0;font-size:14px}.note{font-size:12px;color:var(--muted)}.muted{color:var(--muted)}
+button,select,input{font:inherit}button{cursor:pointer}.btnmain{background:var(--rust);color:white;border:0;padding:10px 15px;font-weight:bold}.btnplain{background:transparent;border:1px solid var(--line);padding:9px 13px;color:var(--ink)}
+button:focus,input:focus,select:focus{outline:2px solid var(--ochre);outline-offset:2px}.option{border:1px solid var(--line);padding:10px;margin:8px 0;background:#fff}.option label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}.pill{font-size:11px;color:var(--muted);background:#f0eee7;padding:3px 7px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metric{background:#f5f2e9;padding:10px;text-align:center;border-bottom:2px solid var(--sage)}.metric b{font-size:23px;display:block}.metric span{font-size:11px;color:var(--muted)}
+.result{background:#eeeadf;padding:13px;margin-top:12px;border-left:4px solid var(--sage)}.hidden{display:none}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.field{display:grid;grid-template-columns:1fr 88px;gap:10px;align-items:center;margin:8px 0;padding:8px 0;border-bottom:1px solid var(--line)}.field input{width:88px;padding:7px;border:1px solid var(--line);background:#fffefa;text-align:right}.weightbar{height:9px;background:#e8e4d9;margin-top:6px}.weightbar span{display:block;height:100%;background:var(--sage)}
+footer{margin:18px 0;color:var(--muted);font-size:11px;border-top:1px solid var(--line);padding-top:10px}a{color:var(--rust)}.tag{display:inline-block;padding:3px 8px;background:#e8eee7;color:#4e6751;font-size:11px;margin:2px 4px 2px 0}
+@media(max-width:760px){.layout,.grid2{grid-template-columns:1fr}h1{font-size:24px}.field{grid-template-columns:1fr 76px}}
+@media print{body{background:white}main{max-width:none;margin:0}.no-print{display:none!important}.panel{break-inside:avoid}}
+</style></head><body><main><header><div class="kicker">MANAGEMENT · DIGITAL RESOURCE I10.2</div><h1>AI评分标准审查台</h1><p>从AI生成的评分标准初稿出发，审查评价维度、权重和程序是否充分。</p></header>
+<div class="callout"><b>项目情境｜小组作业评分标准优化</b><br>教师展示一份AI生成的评分标准初稿。请你担任“评分标准审查员”，判断这份初稿是否充分体现了成员投入、个人贡献和团队协作，并尝试提出修改方案。</div>
+<div class="layout"><section class="panel"><div class="sectionno">01 / AI-GENERATED DRAFT</div><h2>AI生成的评分标准初稿</h2><p class="note">以下为课堂专门设计的模拟初稿，突出易观察的最终成果指标，故意保留可供审查的不足；不是实际学生成绩，也不是自动评分结果。</p>
+<div class="field"><div><b>最终成果质量</b><div class="note">报告完整性、内容质量</div><div class="weightbar"><span style="width:40%"></span></div></div><b>40%</b></div>
+<div class="field"><div><b>汇报展示效果</b><div class="note">表达清晰度、现场呈现</div><div class="weightbar"><span style="width:30%"></span></div></div><b>30%</b></div>
+<div class="field"><div><b>创新性</b><div class="note">观点新颖程度、方案创意</div><div class="weightbar"><span style="width:20%"></span></div></div><b>20%</b></div>
+<div class="field"><div><b>格式规范</b><div class="note">结构、排版与格式</div><div class="weightbar"><span style="width:10%"></span></div></div><b>10%</b></div>
+<div class="result"><b>初稿总权重：100%</b><br>初稿主要评价最终成果和展示效果，对学习过程及个人差异关注不足。</div>
+<div class="sectionno" style="margin-top:18px">02 / FAIRNESS AUDIT</div><h2>依据公平理论检查遗漏</h2><p class="note">勾选你认为初稿需要补充或进一步说明的内容。</p>
+<div id="auditList">
+<div class="option"><label><input type="checkbox" value="过程投入">是否记录资料搜集、数据整理、分析撰写等过程投入？</label></div>
+<div class="option"><label><input type="checkbox" value="个人贡献">是否能够识别每位成员的实际贡献，而不是只给小组一个总分？</label></div>
+<div class="option"><label><input type="checkbox" value="团队协作">是否评价成员之间的沟通、协作与任务衔接？</label></div>
+<div class="option"><label><input type="checkbox" value="证据依据">是否明确评价证据及不同任务的可比条件？</label></div>
+<div class="option"><label><input type="checkbox" value="程序透明">是否提前公布规则，并设置反馈或复核程序？</label></div>
+</div><button class="btnmain" id="audit">提交审查</button><div id="auditFeedback" class="result hidden" aria-live="polite"></div>
+</section><aside class="panel"><div class="sectionno">03 / REVISE THE RUBRIC</div><h2>尝试调整评分权重</h2><p class="note">以下为一种可讨论的示例方案，不是唯一标准。可按课程目标调整权重，但总计必须为100%。</p>
+<div id="weights">
+<div class="field"><label for="w1"><b>最终成果质量</b><small class="note">报告完整性、内容质量</small></label><input id="w1" type="number" min="0" max="100" value="30"></div>
+<div class="field"><label for="w2"><b>分析过程与证据</b><small class="note">资料来源、数据分析、论证过程</small></label><input id="w2" type="number" min="0" max="100" value="20"></div>
+<div class="field"><label for="w3"><b>个人贡献</b><small class="note">任务记录、版本记录、成员自评互评</small></label><input id="w3" type="number" min="0" max="100" value="20"></div>
+<div class="field"><label for="w4"><b>团队协作</b><small class="note">分工衔接、沟通协作、共同解决问题</small></label><input id="w4" type="number" min="0" max="100" value="15"></div>
+<div class="field"><label for="w5"><b>汇报展示</b><small class="note">表达、结构与回应问题</small></label><input id="w5" type="number" min="0" max="100" value="10"></div>
+<div class="field"><label for="w6"><b>学术规范与诚信</b><small class="note">引用规范、数据真实、独立完成</small></label><input id="w6" type="number" min="0" max="100" value="5"></div>
+</div>
+<div class="row"><b>当前权重合计</b><strong class="bigscore" id="total">100%</strong></div><div id="weightMsg" class="note">合计为100%，可以生成建议。</div>
+<div class="callout"><b>程序保障建议</b><br>评分标准提前公布；保留任务分工与过程记录；结合教师评价和成员互评；允许学生对评价依据提出说明或复核申请。</div>
+<button class="btnmain" id="reportBtn">生成评分标准优化建议</button> <button class="btnplain" id="defaultBtn">恢复示例权重</button>
+<div id="report" class="result hidden" aria-live="polite"></div>
+</aside></div>
+<footer>《管理学》第十章“激励”｜数字教学资源 I10｜离线HTML5原型，无需联网。所有情境数据均为教学模拟材料，不用于真实员工或学生的实际评分。</footer></main><script>
+const weights=['w1','w2','w3','w4','w5','w6'];const names=['最终成果质量','分析过程与证据','个人贡献','团队协作','汇报展示','学术规范与诚信'];function sumW(){return weights.reduce((s,id)=>s+(Number(document.getElementById(id).value)||0),0)}function updateW(){const s=sumW();document.getElementById('total').textContent=s+'%';const m=document.getElementById('weightMsg');m.textContent=s===100?'合计为100%，可以生成建议。':'当前合计为'+s+'%，请调整至100%后再生成。';m.style.color=s===100?'#4e6751':'#b85c38';}weights.forEach(id=>document.getElementById(id).addEventListener('input',updateW));
+document.getElementById('audit').onclick=()=>{const checked=[...document.querySelectorAll('#auditList input:checked')].map(x=>x.value);const f=document.getElementById('auditFeedback');f.classList.remove('hidden');if(!checked.length){f.innerHTML='<b>尚未识别出需要审查的方面。</b><br>请再检查初稿是否只关注最终成果，而忽略了成员的投入与评价程序。';return;}f.innerHTML='<b>你识别了 '+checked.length+' 项潜在遗漏：</b><br>'+checked.join('、')+'。<br><br>公平理论提示我们：评价者需要比较投入与产出关系，并关注参照对象是否具有可比性。评分标准还应有明确证据和透明程序。';};
+document.getElementById('defaultBtn').onclick=()=>{[30,20,20,15,10,5].forEach((v,i)=>document.getElementById(weights[i]).value=v);updateW();document.getElementById('report').classList.add('hidden');};
+document.getElementById('reportBtn').onclick=()=>{const s=sumW(),r=document.getElementById('report');r.classList.remove('hidden');if(s!==100){r.innerHTML='<b>暂不能生成。</b><br>请先将评分权重调整为100%。';return;}const vals=weights.map((id,i)=>names[i]+'：'+document.getElementById(id).value+'%');const audits=[...document.querySelectorAll('#auditList input:checked')].map(x=>x.value);const text='小组作业评分标准优化建议\n'+vals.join('\n')+'\n审查重点：'+(audits.join('、')||'过程投入、个人贡献、团队协作与程序透明')+'\n程序保障：提前公布标准；保留过程证据；教师评价与成员互评结合；设置反馈和复核渠道。\n说明：本方案为教学讨论稿，权重应结合课程目标、任务特点和学生反馈进一步论证。';r.innerHTML='<b>评分标准优化建议已生成</b><br>'+vals.join('<br>')+'<br><br><b>审查重点：</b>'+(audits.join('、')||'请补充审查记录')+'<br><b>程序保障：</b>提前公布标准、保留过程证据、教师评价与成员互评结合、设置反馈和复核渠道。<br><p class="note">该方案是教学讨论稿，不能直接视为公平评分的唯一标准。</p><button class="btnplain no-print" id="copyReport">复制建议</button> <button class="btnplain no-print" onclick="window.print()">打印 / 保存PDF</button>';document.getElementById('copyReport').onclick=()=>{if(navigator.clipboard){navigator.clipboard.writeText(text).then(()=>alert('已复制评分建议。')).catch(()=>alert('复制失败，请使用打印功能。'));}else alert('当前浏览器不支持自动复制，请使用打印功能。');};};updateW();
+</script></body></html>
